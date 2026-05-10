@@ -19,6 +19,6 @@ This project analyzes supermarket sales data using Python.
 - Columns: branch, city, product_category, total_price
 
 ## 📈 Charts
-- Sales by Product Category
-- Sales by City
-- Sales by Branch
+![Category](sales_by_category.png)
+![City](sales_by_city.png)
+![Branch](sales_by_branch.png)
